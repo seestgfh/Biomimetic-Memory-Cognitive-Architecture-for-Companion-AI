@@ -1,0 +1,79 @@
+{
+  "parsed_messages": 18473,
+  "samples_total": 6485,
+  "remember": 1853,
+  "skip_kept": 4632,
+  "train": 5837,
+  "val": 648,
+  "categories": {
+    "boundary": 351,
+    "preference": 252,
+    "habit": 101,
+    "feeling": 751,
+    "plan": 222,
+    "fact": 108,
+    "milestone": 59,
+    "nickname": 9
+  },
+  "stages": {
+    "durable": 880,
+    "tentative": 973
+  },
+  "reasons_top": [
+    [
+      "no_signal",
+      2621
+    ],
+    [
+      "too_short",
+      1430
+    ],
+    [
+      "long_self",
+      629
+    ],
+    [
+      "mundane",
+      581
+    ],
+    [
+      "preference",
+      341
+    ],
+    [
+      "boundary",
+      262
+    ],
+    [
+      "plan",
+      222
+    ],
+    [
+      "feeling",
+      122
+    ],
+    [
+      "habit",
+      101
+    ],
+    [
+      "identity",
+      99
+    ],
+    [
+      "milestone",
+      59
+    ],
+    [
+      "nickname",
+      9
+    ],
+    [
+      "explicit_remember",
+      9
+    ]
+  ],
+  "privacy": "names→PeerA/PeerB; phones/emails/wxid redacted; raw chat must not be committed",
+  "label_type": "weak_silver",
+  "next": "人工抽检 val；尤其核对 boundary/milestone/preference 误标"
+}

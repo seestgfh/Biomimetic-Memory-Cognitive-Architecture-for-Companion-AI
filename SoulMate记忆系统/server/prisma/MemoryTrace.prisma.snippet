@@ -1,0 +1,63 @@
+﻿/// 仿生记忆痕迹（Companion + AP Psychology 精细模型）
+model MemoryTrace {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  agentId      String?
+  chatId       String?
+  /// sensory | stm | ltm
+  store        String   @default("stm")
+  /// explicit | implicit
+  track        String   @default("explicit")
+  /// semantic | episodic | flashbulb | procedural | priming
+  kind         String
+  /// nickname | preference | boundary | plan | milestone | feeling | habit | fact | other
+  category     String   @default("other")
+  /// tentative（暂存待复现）| durable（可长期保留）
+  stage        String   @default("tentative")
+  /// 记忆内容（深加工后的语义单元）
+  content      String
+  /// 一句话 gist（模糊回忆时优先用）
+  gist         String?
+  /// 检索线索（空格分隔关键词 / 情绪 / 场景）
+  cues         String   @default("")
+  /// 关联主题标签（空格分隔）
+  themes       String   @default("")
+  /// 来源原文摘要（防 source amnesia 伪造出处）
+  sourceNote   String?
+  /// 情绪标签（mood-congruent retrieval）
+  emotion      String?
+  /// 情绪效价 -1..1
+  valence      Float    @default(0)
+  /// 唤醒度 0..1（高唤醒更易闪光灯编码）
+  arousal      Float    @default(0.2)
+  /// 显著性 0..1（编码筛选核心分数）
+  salience     Float    @default(0.5)
+  /// 0–1 痕迹强度；检索/复现会抬升（LTP）
+  strength     Float    @default(0.7)
+  /// Ebbinghaus 稳定度 S，越大忘得越慢
+  stability    Float    @default(1.0)
+  /// 置信度 0..1（表达时决定是否含糊）
+  confidence   Float    @default(0.7)
+  /// 是否用户明确要求记住
+  rememberFlag Boolean  @default(false)
+  /// 是否抑制（motivated forgetting / repression）
+  repressed    Boolean  @default(false)
+  /// 是否已巩固进 LTM
+  consolidated Boolean  @default(false)
+  /// 用户是否明确纠正过（立即 reconsolidation）
+  corrected    Boolean  @default(false)
+  /// 提及/复现次数（staging: 复现才耐久）
+  mentionCount Int      @default(1)
+  accessCount  Int      @default(0)
+  lastAccessAt DateTime?
+  lastRehearseAt DateTime?
+  encodedAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([userId, store, kind])
+  @@index([userId, stage, salience])
+  @@index([userId, category])
+  @@index([userId, strength])
+  @@index([userId, updatedAt])
+}

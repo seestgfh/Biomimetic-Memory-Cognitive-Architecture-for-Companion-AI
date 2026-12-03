@@ -1,0 +1,125 @@
+{
+  "annotation_field_used": "suggested.action (human_action was empty; synced back into human_action)",
+  "reviewed": 55,
+  "gold_dist": {
+    "skip": 16,
+    "remember": 36,
+    "unsure": 3
+  },
+  "gold_train_usable": 52,
+  "unsure_excluded": 3,
+  "weak_vs_gold_agree": 36,
+  "weak_vs_gold_disagree": 16,
+  "weak_accuracy_on_decided": 0.692,
+  "disagreements_sample": [
+    {
+      "id": "wx_004243",
+      "user": "我不要考试。",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_008309",
+      "user": "或者加个别的零食",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_006531",
+      "user": "你要不要喝",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_012295",
+      "user": "看起来特别好吃欸 玩的开心呀 下午天气很热可以多去室内的项目 别太累啦",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_018172",
+      "user": "我现在不想理解",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "preference"
+    },
+    {
+      "id": "wx_011243",
+      "user": "你快删掉我 把我骂一顿",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_016327",
+      "user": "哦 你不要提",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_010414",
+      "user": "我不想撇清就是因为。",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "preference"
+    },
+    {
+      "id": "wx_006132",
+      "user": "没喜欢上别人",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "preference"
+    },
+    {
+      "id": "wx_004747",
+      "user": "你要不要听",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_018278",
+      "user": "你用不着多喜欢我",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "preference"
+    },
+    {
+      "id": "wx_014493",
+      "user": "当然一般来说可能会借别的班老师给我们上",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    },
+    {
+      "id": "wx_008457",
+      "user": "不喜欢不喜欢",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "preference"
+    },
+    {
+      "id": "wx_018170",
+      "user": "我怎么理解你不喜欢我",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "preference"
+    },
+    {
+      "id": "wx_011218",
+      "user": "我把微信删掉三天",
+      "weak": "remember",
+      "gold": "skip",
+      "cat": "boundary"
+    }
+  ],
+  "outputs": [
+    "selection_gold.jsonl",
+    "human_review_priority.jsonl (human_action synced)"
+  ]
+}
